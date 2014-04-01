@@ -1,1 +1,2 @@
-Welcome to the arduino_midi_library wiki!
+If you're looking for the documentation, it's here:
+http://arduinomidilib.fortyseveneffects.com
