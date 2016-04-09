@@ -1,2 +1,2 @@
-If you're looking for the documentation, it's here:
+# Documentation:
 http://arduinomidilib.fortyseveneffects.com
