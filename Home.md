@@ -1,2 +1,2 @@
-# Documentation:
+## Documentation:
 http://arduinomidilib.fortyseveneffects.com
