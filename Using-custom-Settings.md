@@ -12,7 +12,7 @@ struct DefaultSettings
     */
     static const bool UseRunningStatus = false;
 
-    /*! NoteOn with 0 velocity should be handled as NoteOf.\n
+    /*! NoteOn with 0 velocity should be handled as NoteOff.\n
     Set to true  to get NoteOff events when receiving null-velocity NoteOn messages.\n
     Set to false to get NoteOn  events when receiving null-velocity NoteOn messages.
     */
