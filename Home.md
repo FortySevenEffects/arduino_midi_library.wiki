@@ -1,5 +1,5 @@
 ## Extended Documentation:
-http://arduinomidilib.fortyseveneffects.com
+http://fortyseveneffects.github.io/arduino_midi_library/
 
 ### Using MIDI.begin
 
