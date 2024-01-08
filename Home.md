@@ -23,4 +23,4 @@ Thru is enabled by default, you can turn it off using appropriate methods.
 
 ### Hardware
 
-Take a look at [the MIDI.org schematic](http://www.midi.org/techspecs/electrispec.php).
+Take a look at [the MIDI.org schematic](https://www.midi.org/specifications/midi-transports-specifications/5-pin-din-electrical-specs).
